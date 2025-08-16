@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kabwe Institute Of Technology Library</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <h1>KIT Library</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="#departments">Departments</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <button id="login-btn">Student Login</button>
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="search-bar" id="search-bar">
+        <div class="container">
+            <input type="text" id="search-input" placeholder="Search books, journals, resources...">
+            <button id="search-submit">Search</button>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Technical Knowledge Hub</h2>
+                <p>Access specialized resources for Mechanical, Construction, Business, Commercial, and Engineering studies</p>
+                <button class="cta">Explore Resources</button>
+            </div>
+        </section>
+
+        <section class="departments" id="departments">
+            <div class="container">
+                <h2>Our Departments</h2>
+                <div class="department-grid" id="department-grid">
+                    <!-- Departments will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section class="resources" id="resources">
+            <div class="container">
+                <h2>Library Resources</h2>
+                <div class="resource-cards">
+                    <div class="resource-card">
+                        <i class="fas fa-book"></i>
+                        <h3>Textbooks</h3>
+                        <p>Comprehensive collection of technical textbooks</p>
+                    </div>
+                    <div class="resource-card">
+                        <i class="fas fa-newspaper"></i>
+                        <h3>Journals</h3>
+                        <p>Latest industry publications and research</p>
+                    </div>
+                    <div class="resource-card">
+                        <i class="fas fa-laptop"></i>
+                        <h3>E-Resources</h3>
+                        <p>Online databases and digital materials</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-section">
+                <h3>Library Hours</h3>
+                <p>Mon-Fri: 8:00 AM - 6:00 PM</p>
+                <p>Sat: 10:00 AM - 4:00 PM</p>
+                <p>Sun: Closed</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-phone"></i> 0779562874
+</p>
+                <p><i class="fas fa-envelope"></i> Kabweit@gmail.com </p>
+                <p><i class="fas fa-map-marker-alt"></i> Mukobeko Township, Kabwe</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Library Policies</a></li>
+                    <li><a href="#">Research Help</a></li>
+                    <li><a href="#">Faculty Resources</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Kabwe Institute Of Technology</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Student Login</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Student ID</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="cta">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
